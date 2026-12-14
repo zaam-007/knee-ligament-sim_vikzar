@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSimDocument Version="30000">
+	<ForwardTool name="Runner18">
+		
+		<model_file>../runner18_scaled_passiveFlex.osim</model_file>
+		
+		<replace_force_set>false</replace_force_set>
+		
+		<force_set_files />
+		
+		<results_directory>C:\VIKZ\Knee_Model_V2\Passive_Flexion\py_verify_out</results_directory>
+		
+		<output_precision>8</output_precision>
+		
+		<initial_time>0</initial_time>
+		
+		<final_time>6.14458758</final_time>
+		
+		<solve_for_equilibrium_for_auxiliary_states>false</solve_for_equilibrium_for_auxiliary_states>
+		
+		<maximum_number_of_integrator_steps>20000</maximum_number_of_integrator_steps>
+		
+		<maximum_integrator_step_size>1</maximum_integrator_step_size>
+		
+		<minimum_integrator_step_size>1e-008</minimum_integrator_step_size>
+		
+		<integrator_error_tolerance>1e-005</integrator_error_tolerance>
+		
+		<AnalysisSet name="Analyses">
+			<objects>
+				<ForceReporter name="ForceReporter">
+					
+					<on>true</on>
+					
+					<start_time>0</start_time>
+					
+					<end_time>10</end_time>
+					
+					<step_interval>1</step_interval>
+					
+					<in_degrees>true</in_degrees>
+					
+					<include_constraint_forces>false</include_constraint_forces>
+				</ForceReporter>
+				<PointKinematics name="PointKinematics">
+					
+					<on>true</on>
+					
+					<start_time>0</start_time>
+					
+					<end_time>1</end_time>
+					
+					<step_interval>1</step_interval>
+					
+					<in_degrees>true</in_degrees>
+					<body_name>tibia_r</body_name>
+					<relative_to_body_name>ground</relative_to_body_name>
+					<point_name>pACL_t</point_name>
+					<point> 0.008  -0.034  0 </point>
+				</PointKinematics>
+			</objects>
+			<groups />
+		</AnalysisSet>
+		
+		<ControllerSet name="Controllers">
+			<objects />
+			<groups />
+		</ControllerSet>
+		
+		<external_loads_file />
+		
+		<states_file />
+		
+		<use_specified_dt>false</use_specified_dt>
+	</ForwardTool>
+</OpenSimDocument>

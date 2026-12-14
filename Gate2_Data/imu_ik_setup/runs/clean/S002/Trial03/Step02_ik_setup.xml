@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40600">
+  <IMUInverseKinematicsTool name="S002_Trial03_Step02_clean">
+    <results_directory>C:\VIKZ\Gate2_Data\imu_ik_out\clean\S002\Trial03</results_directory>
+    <model_file>C:\VIKZ\Gate2_Data\imu_ik_setup\models\S002\S002_calibrated.osim</model_file>
+    <constraint_weight>Inf</constraint_weight>
+    <accuracy>1e-05</accuracy>
+    <time_range>5.710000 6.790000</time_range>
+    <output_motion_file>Step02_imu_ik.mot</output_motion_file>
+    <report_errors>false</report_errors>
+    <sensor_to_opensim_rotations>0 0 0</sensor_to_opensim_rotations>
+    <orientations_file>C:\VIKZ\Gate2_Data\synthetic_imu\clean\S002\Trial03\Step02_imu.sto</orientations_file>
+    <OrientationWeightSet name="orientation_weights">
+      <objects />
+      <groups />
+    </OrientationWeightSet>
+  </IMUInverseKinematicsTool>
+</OpenSimDocument>

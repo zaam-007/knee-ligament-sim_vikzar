@@ -1,0 +1,87 @@
+[2026-11-26 10:48:28.276] [info] Updating Model file from 20302 to latest format...
+[2026-11-26 10:48:28.299] [info] Loaded model Hang_3R_3T from file C:\VIKZ\ModelwithKneeLigaments.osim
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'talus.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'foot.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-11-26 10:48:28.301] [warning] Couldn't find file 'l_femur.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'l_tibia.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'l_fibula.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'patella_l.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-11-26 10:48:28.302] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-11-26 10:48:47.805] [info] Updating Model file from 20302 to latest format...
+[2026-11-26 10:48:47.826] [info] Loaded model Hang_3R_3T from file C:\VIKZ\ModelwithKneeLigaments.osim
+[2026-11-26 10:48:47.826] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'talus.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'foot.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_femur.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_tibia.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_fibula.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'patella_l.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-11-26 10:48:47.827] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-11-26 10:48:47.828] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-11-26 10:48:47.828] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-11-26 10:48:47.828] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-11-26 10:48:47.828] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-11-26 10:48:47.828] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-11-26 10:51:52.849] [info] Updating Model file from 20302 to latest format...
+[2026-11-26 10:51:52.872] [info] Loaded model Hang_3R_3T from file C:\VIKZ\ModelwithKneeLigaments.osim
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'talus.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'foot.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'l_femur.vtp'.
+[2026-11-26 10:51:52.873] [warning] Couldn't find file 'l_tibia.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'l_fibula.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'patella_l.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-11-26 10:51:52.874] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-11-26 10:52:20.522] [info] Updating Model file from 30000 to latest format...
+[2026-11-26 10:52:20.527] [error] Object::newInstanceOfType(): object type 'CustomLigament' is not a registered Object! It will be ignored.
+[2026-11-26 10:53:23.460] [info] Updating Model file from 30000 to latest format...
+[2026-11-26 10:53:23.468] [info] Loaded model Runner18 from file C:\VIKZ\Knee_Model_V2\runner18_scaled_fixed30.osim
+[2026-11-26 10:53:23.469] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 10:53:23.469] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 10:53:23.469] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 10:53:23.469] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_lat.obj'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_med.obj'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file '.\Geometry\OK_femur.obj'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 10:53:23.470] [warning] Couldn't find file '.\Geometry\OK_tibia.obj'.
+[2026-11-26 10:54:31.775] [info] Old version storage/motion file encountered
+[2026-11-26 10:54:31.775] [info] Storage: read data file = C:\VIKZ\Knee_Model_V2\AP_Laxity\ap_30.mot (nr=2801 nc=7)
+[2026-11-26 10:54:31.775] [info] .. assuming rotations in Degrees..

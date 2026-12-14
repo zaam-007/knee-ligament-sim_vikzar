@@ -1,0 +1,498 @@
+[2026-11-26 17:40:09.832] [info] Preparing to run ForwardTool.
+[2026-11-26 17:40:09.834] [info] AbstractTool Runner18 loading model ../runner18_scaled_passiveFlex.osim
+[2026-11-26 17:40:09.840] [info] Updating Model file from 30000 to latest format...
+[2026-11-26 17:40:09.854] [info] Loaded model Runner18 from file ../runner18_scaled_passiveFlex.osim
+[2026-11-26 17:40:09.855] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 17:40:09.856] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 17:40:09.856] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 17:40:09.856] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 17:40:09.856] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_lat.obj'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_med.obj'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file '.\Geometry\OK_femur.obj'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 17:40:09.857] [warning] Couldn't find file '.\Geometry\OK_tibia.obj'.
+[2026-11-26 17:40:10.083] [warning] Running tool Runner18...
+[2026-11-26 17:40:10.083] [info] No external loads will be applied (external loads file not specified).
+[2026-11-26 17:40:10.305] [cout] [info] MODEL: Runner18
+
+numStates = 75
+numCoordinates = 16
+numSpeeds = 16
+numActuators = 21
+numBodies = 4
+numConstraints = 0
+numProbes = 0
+
+ANALYSES (total: 2)
+analysis[0] = ForceReporter
+analysis[1] = PointKinematics
+
+BODIES (total: 4)
+body[0] = pelvis. mass: 12.1489
+              moments of inertia:  ~[0.134454,0.113919,0.0757283]
+              products of inertia: ~[0,0,0]
+body[1] = femur_r. mass: 9.59514
+              moments of inertia:  ~[0.177627,0.0465625,0.187311]
+              products of inertia: ~[0,0,0]
+body[2] = patella_r. mass: 0.4875
+              moments of inertia:  ~[1.6e-05,7.4e-05,7.4e-05]
+              products of inertia: ~[0,0,0]
+body[3] = tibia_r. mass: 3.82458
+              moments of inertia:  ~[0.0349592,0.00353754,0.0354447]
+              products of inertia: ~[0,0,0]
+
+JOINTS (total: 4)
+joint[0] = ground_pelvis. parent: ground_offset, child: pelvis_offset
+joint[1] = hip_r. parent: pelvis_offset, child: femur_r_offset
+joint[2] = pf_r. parent: femur_r_offset, child: patella_r_offset
+joint[3] = knee_r. parent: femur_r_offset, child: tibia_r_offset
+
+ACTUATORS (total: 21)
+actuator[0] = vas_med_r
+actuator[1] = vas_int_r
+actuator[2] = vas_lat_r
+actuator[3] = aACL_muscle
+actuator[4] = pACL_muscle
+actuator[5] = aPCL_muscle
+actuator[6] = pPCL_muscle
+actuator[7] = LCL_muscle
+actuator[8] = PFL_muscle
+actuator[9] = CAPa_muscle
+actuator[10] = CAPl_muscle
+actuator[11] = CAPo_muscle
+actuator[12] = CAPm_muscle
+actuator[13] = aMCL_muscle
+actuator[14] = iMCL_muscle
+actuator[15] = pMCL_muscle
+actuator[16] = aCM_muscle
+actuator[17] = pCM_muscle
+actuator[18] = cPT_muscle
+actuator[19] = mPT_muscle
+actuator[20] = lPT_muscle
+
+STATES (total: 75)
+y[0] = /jointset/ground_pelvis/pelvis_tilt/value
+y[1] = /jointset/ground_pelvis/pelvis_tilt/speed
+y[2] = /jointset/ground_pelvis/pelvis_list/value
+y[3] = /jointset/ground_pelvis/pelvis_list/speed
+y[4] = /jointset/ground_pelvis/pelvis_rotation/value
+y[5] = /jointset/ground_pelvis/pelvis_rotation/speed
+y[6] = /jointset/ground_pelvis/pelvis_tx/value
+y[7] = /jointset/ground_pelvis/pelvis_tx/speed
+y[8] = /jointset/ground_pelvis/pelvis_ty/value
+y[9] = /jointset/ground_pelvis/pelvis_ty/speed
+y[10] = /jointset/ground_pelvis/pelvis_tz/value
+y[11] = /jointset/ground_pelvis/pelvis_tz/speed
+y[12] = /jointset/hip_r/hip_flexion_r/value
+y[13] = /jointset/hip_r/hip_flexion_r/speed
+y[14] = /jointset/hip_r/hip_adduction_r/value
+y[15] = /jointset/hip_r/hip_adduction_r/speed
+y[16] = /jointset/hip_r/hip_rotation_r/value
+y[17] = /jointset/hip_r/hip_rotation_r/speed
+y[18] = /jointset/pf_r/pf_ty_r/value
+y[19] = /jointset/pf_r/pf_ty_r/speed
+y[20] = /jointset/knee_r/knee_angle_r/value
+y[21] = /jointset/knee_r/knee_angle_r/speed
+y[22] = /jointset/knee_r/knee_add_r/value
+y[23] = /jointset/knee_r/knee_add_r/speed
+y[24] = /jointset/knee_r/knee_rot_r/value
+y[25] = /jointset/knee_r/knee_rot_r/speed
+y[26] = /jointset/knee_r/knee_tx_r/value
+y[27] = /jointset/knee_r/knee_tx_r/speed
+y[28] = /jointset/knee_r/knee_ty_r/value
+y[29] = /jointset/knee_r/knee_ty_r/speed
+y[30] = /jointset/knee_r/knee_tz_r/value
+y[31] = /jointset/knee_r/knee_tz_r/speed
+y[32] = /forceset/rot_damper/dissipated_energy
+y[33] = /forceset/vas_med_r/activation
+y[34] = /forceset/vas_med_r/fiber_length
+y[35] = /forceset/vas_int_r/activation
+y[36] = /forceset/vas_int_r/fiber_length
+y[37] = /forceset/vas_lat_r/activation
+y[38] = /forceset/vas_lat_r/fiber_length
+y[39] = /forceset/aACL_muscle/activation
+y[40] = /forceset/aACL_muscle/fiber_length
+y[41] = /forceset/pACL_muscle/activation
+y[42] = /forceset/pACL_muscle/fiber_length
+y[43] = /forceset/aPCL_muscle/activation
+y[44] = /forceset/aPCL_muscle/fiber_length
+y[45] = /forceset/pPCL_muscle/activation
+y[46] = /forceset/pPCL_muscle/fiber_length
+y[47] = /forceset/LCL_muscle/activation
+y[48] = /forceset/LCL_muscle/fiber_length
+y[49] = /forceset/PFL_muscle/activation
+y[50] = /forceset/PFL_muscle/fiber_length
+y[51] = /forceset/CAPa_muscle/activation
+y[52] = /forceset/CAPa_muscle/fiber_length
+y[53] = /forceset/CAPl_muscle/activation
+y[54] = /forceset/CAPl_muscle/fiber_length
+y[55] = /forceset/CAPo_muscle/activation
+y[56] = /forceset/CAPo_muscle/fiber_length
+y[57] = /forceset/CAPm_muscle/activation
+y[58] = /forceset/CAPm_muscle/fiber_length
+y[59] = /forceset/aMCL_muscle/activation
+y[60] = /forceset/aMCL_muscle/fiber_length
+y[61] = /forceset/iMCL_muscle/activation
+y[62] = /forceset/iMCL_muscle/fiber_length
+y[63] = /forceset/pMCL_muscle/activation
+y[64] = /forceset/pMCL_muscle/fiber_length
+y[65] = /forceset/aCM_muscle/activation
+y[66] = /forceset/aCM_muscle/fiber_length
+y[67] = /forceset/pCM_muscle/activation
+y[68] = /forceset/pCM_muscle/fiber_length
+y[69] = /forceset/cPT_muscle/activation
+y[70] = /forceset/cPT_muscle/fiber_length
+y[71] = /forceset/mPT_muscle/activation
+y[72] = /forceset/mPT_muscle/fiber_length
+y[73] = /forceset/lPT_muscle/activation
+y[74] = /forceset/lPT_muscle/fiber_length
+
+[2026-11-26 17:40:10.323] [info] -------
+[2026-11-26 17:40:10.323] [info] Manager
+[2026-11-26 17:40:10.324] [info] -------
+[2026-11-26 17:40:10.324] [info] Starting integration at initial time 0.00 s...
+[2026-11-26 17:43:28.638] [info] PointKinematics.end: Finalizing analysis PointKinematics.
+[2026-11-26 17:43:28.638] [info] Integration complete at final time 40.00 s.
+[2026-11-26 17:43:28.638] [info]  - CPU time elapsed: 196.546875 s
+[2026-11-26 17:43:28.638] [info]  - real time elapsed: 198.314412 s
+[2026-11-26 17:43:28.638] [info]  - ratio sim-to-real time: 0.202
+[2026-11-26 17:43:28.638] [info]  - integrator method: RungeKuttaMerson
+[2026-11-26 17:43:28.639] [info]  - number of realizations: 108486
+[2026-11-26 17:43:28.639] [info]  - number of steps taken / attempted: 19486 / 27121
+[2026-11-26 17:43:28.639] [info]  - number of projections: 2978
+[2026-11-26 17:43:28.639] [info]  - number of iterations: 27121
+[2026-11-26 17:43:28.639] [info] Printing results of investigation Runner18 to .
+[2026-11-26 18:50:10.260] [info] Preparing to run ForwardTool.
+[2026-11-26 18:50:10.261] [info] AbstractTool Runner18 loading model ../runner18_scaled_passiveFlex.osim
+[2026-11-26 18:50:10.272] [info] Updating Model file from 30000 to latest format...
+[2026-11-26 18:50:10.308] [info] Loaded model Runner18 from file ../runner18_scaled_passiveFlex.osim
+[2026-11-26 18:50:10.309] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-26 18:50:10.309] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-26 18:50:10.309] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-26 18:50:10.310] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-26 18:50:10.310] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_lat.obj'.
+[2026-11-26 18:50:10.310] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_med.obj'.
+[2026-11-26 18:50:10.311] [warning] Couldn't find file '.\Geometry\OK_femur.obj'.
+[2026-11-26 18:50:10.311] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-26 18:50:10.311] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-26 18:50:10.312] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-26 18:50:10.312] [warning] Couldn't find file '.\Geometry\OK_tibia.obj'.
+[2026-11-26 18:50:10.891] [warning] Running tool Runner18...
+[2026-11-26 18:50:10.892] [info] No external loads will be applied (external loads file not specified).
+[2026-11-26 18:50:11.364] [cout] [info] MODEL: Runner18
+
+numStates = 75
+numCoordinates = 16
+numSpeeds = 16
+numActuators = 21
+numBodies = 4
+numConstraints = 0
+numProbes = 0
+
+ANALYSES (total: 2)
+analysis[0] = ForceReporter
+analysis[1] = PointKinematics
+
+BODIES (total: 4)
+body[0] = pelvis. mass: 12.1489
+              moments of inertia:  ~[0.134454,0.113919,0.0757283]
+              products of inertia: ~[0,0,0]
+body[1] = femur_r. mass: 9.59514
+              moments of inertia:  ~[0.177627,0.0465625,0.187311]
+              products of inertia: ~[0,0,0]
+body[2] = patella_r. mass: 0.4875
+              moments of inertia:  ~[1.6e-05,7.4e-05,7.4e-05]
+              products of inertia: ~[0,0,0]
+body[3] = tibia_r. mass: 3.82458
+              moments of inertia:  ~[0.0349592,0.00353754,0.0354447]
+              products of inertia: ~[0,0,0]
+
+JOINTS (total: 4)
+joint[0] = ground_pelvis. parent: ground_offset, child: pelvis_offset
+joint[1] = hip_r. parent: pelvis_offset, child: femur_r_offset
+joint[2] = pf_r. parent: femur_r_offset, child: patella_r_offset
+joint[3] = knee_r. parent: femur_r_offset, child: tibia_r_offset
+
+ACTUATORS (total: 21)
+actuator[0] = vas_med_r
+actuator[1] = vas_int_r
+actuator[2] = vas_lat_r
+actuator[3] = aACL_muscle
+actuator[4] = pACL_muscle
+actuator[5] = aPCL_muscle
+actuator[6] = pPCL_muscle
+actuator[7] = LCL_muscle
+actuator[8] = PFL_muscle
+actuator[9] = CAPa_muscle
+actuator[10] = CAPl_muscle
+actuator[11] = CAPo_muscle
+actuator[12] = CAPm_muscle
+actuator[13] = aMCL_muscle
+actuator[14] = iMCL_muscle
+actuator[15] = pMCL_muscle
+actuator[16] = aCM_muscle
+actuator[17] = pCM_muscle
+actuator[18] = cPT_muscle
+actuator[19] = mPT_muscle
+actuator[20] = lPT_muscle
+
+STATES (total: 75)
+y[0] = /jointset/ground_pelvis/pelvis_tilt/value
+y[1] = /jointset/ground_pelvis/pelvis_tilt/speed
+y[2] = /jointset/ground_pelvis/pelvis_list/value
+y[3] = /jointset/ground_pelvis/pelvis_list/speed
+y[4] = /jointset/ground_pelvis/pelvis_rotation/value
+y[5] = /jointset/ground_pelvis/pelvis_rotation/speed
+y[6] = /jointset/ground_pelvis/pelvis_tx/value
+y[7] = /jointset/ground_pelvis/pelvis_tx/speed
+y[8] = /jointset/ground_pelvis/pelvis_ty/value
+y[9] = /jointset/ground_pelvis/pelvis_ty/speed
+y[10] = /jointset/ground_pelvis/pelvis_tz/value
+y[11] = /jointset/ground_pelvis/pelvis_tz/speed
+y[12] = /jointset/hip_r/hip_flexion_r/value
+y[13] = /jointset/hip_r/hip_flexion_r/speed
+y[14] = /jointset/hip_r/hip_adduction_r/value
+y[15] = /jointset/hip_r/hip_adduction_r/speed
+y[16] = /jointset/hip_r/hip_rotation_r/value
+y[17] = /jointset/hip_r/hip_rotation_r/speed
+y[18] = /jointset/pf_r/pf_ty_r/value
+y[19] = /jointset/pf_r/pf_ty_r/speed
+y[20] = /jointset/knee_r/knee_angle_r/value
+y[21] = /jointset/knee_r/knee_angle_r/speed
+y[22] = /jointset/knee_r/knee_add_r/value
+y[23] = /jointset/knee_r/knee_add_r/speed
+y[24] = /jointset/knee_r/knee_rot_r/value
+y[25] = /jointset/knee_r/knee_rot_r/speed
+y[26] = /jointset/knee_r/knee_tx_r/value
+y[27] = /jointset/knee_r/knee_tx_r/speed
+y[28] = /jointset/knee_r/knee_ty_r/value
+y[29] = /jointset/knee_r/knee_ty_r/speed
+y[30] = /jointset/knee_r/knee_tz_r/value
+y[31] = /jointset/knee_r/knee_tz_r/speed
+y[32] = /forceset/rot_damper/dissipated_energy
+y[33] = /forceset/vas_med_r/activation
+y[34] = /forceset/vas_med_r/fiber_length
+y[35] = /forceset/vas_int_r/activation
+y[36] = /forceset/vas_int_r/fiber_length
+y[37] = /forceset/vas_lat_r/activation
+y[38] = /forceset/vas_lat_r/fiber_length
+y[39] = /forceset/aACL_muscle/activation
+y[40] = /forceset/aACL_muscle/fiber_length
+y[41] = /forceset/pACL_muscle/activation
+y[42] = /forceset/pACL_muscle/fiber_length
+y[43] = /forceset/aPCL_muscle/activation
+y[44] = /forceset/aPCL_muscle/fiber_length
+y[45] = /forceset/pPCL_muscle/activation
+y[46] = /forceset/pPCL_muscle/fiber_length
+y[47] = /forceset/LCL_muscle/activation
+y[48] = /forceset/LCL_muscle/fiber_length
+y[49] = /forceset/PFL_muscle/activation
+y[50] = /forceset/PFL_muscle/fiber_length
+y[51] = /forceset/CAPa_muscle/activation
+y[52] = /forceset/CAPa_muscle/fiber_length
+y[53] = /forceset/CAPl_muscle/activation
+y[54] = /forceset/CAPl_muscle/fiber_length
+y[55] = /forceset/CAPo_muscle/activation
+y[56] = /forceset/CAPo_muscle/fiber_length
+y[57] = /forceset/CAPm_muscle/activation
+y[58] = /forceset/CAPm_muscle/fiber_length
+y[59] = /forceset/aMCL_muscle/activation
+y[60] = /forceset/aMCL_muscle/fiber_length
+y[61] = /forceset/iMCL_muscle/activation
+y[62] = /forceset/iMCL_muscle/fiber_length
+y[63] = /forceset/pMCL_muscle/activation
+y[64] = /forceset/pMCL_muscle/fiber_length
+y[65] = /forceset/aCM_muscle/activation
+y[66] = /forceset/aCM_muscle/fiber_length
+y[67] = /forceset/pCM_muscle/activation
+y[68] = /forceset/pCM_muscle/fiber_length
+y[69] = /forceset/cPT_muscle/activation
+y[70] = /forceset/cPT_muscle/fiber_length
+y[71] = /forceset/mPT_muscle/activation
+y[72] = /forceset/mPT_muscle/fiber_length
+y[73] = /forceset/lPT_muscle/activation
+y[74] = /forceset/lPT_muscle/fiber_length
+
+[2026-11-26 18:50:11.376] [info] -------
+[2026-11-26 18:50:11.376] [info] Manager
+[2026-11-26 18:50:11.376] [info] -------
+[2026-11-26 18:50:11.377] [info] Starting integration at initial time 0.00 s...
+[2026-11-26 18:52:46.313] [info] PointKinematics.end: Finalizing analysis PointKinematics.
+[2026-11-26 18:52:46.313] [info] Integration complete at final time 6.14 s.
+[2026-11-26 18:52:46.314] [info]  - CPU time elapsed: 149.640625 s
+[2026-11-26 18:52:46.314] [info]  - real time elapsed: 154.936247 s
+[2026-11-26 18:52:46.314] [info]  - ratio sim-to-real time: 0.040
+[2026-11-26 18:52:46.314] [info]  - integrator method: RungeKuttaMerson
+[2026-11-26 18:52:46.314] [info]  - number of realizations: 28834
+[2026-11-26 18:52:46.315] [info]  - number of steps taken / attempted: 4814 / 7208
+[2026-11-26 18:52:46.315] [info]  - number of projections: 38
+[2026-11-26 18:52:46.315] [info]  - number of iterations: 7208
+[2026-11-26 18:52:46.316] [info] Printing results of investigation Runner18 to C:\VIKZ\Knee_Model_V2\Passive_Flexion\py_verify_out
+[2026-11-29 18:58:58.063] [info] Preparing to run ForwardTool.
+[2026-11-29 18:58:58.065] [info] AbstractTool Runner18 loading model ../runner18_scaled_passiveFlex.osim
+[2026-11-29 18:58:58.070] [info] Updating Model file from 30000 to latest format...
+[2026-11-29 18:58:58.090] [info] Loaded model Runner18 from file ../runner18_scaled_passiveFlex.osim
+[2026-11-29 18:58:58.090] [warning] Couldn't find file 'sacrum.vtp'.
+[2026-11-29 18:58:58.090] [warning] Couldn't find file 'pelvis.vtp'.
+[2026-11-29 18:58:58.090] [warning] Couldn't find file 'l_pelvis.vtp'.
+[2026-11-29 18:58:58.090] [warning] Couldn't find file 'femur.vtp'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_lat.obj'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file '.\Geometry\OK_femur_cartilage_med.obj'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file '.\Geometry\OK_femur.obj'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file 'patella_r.vtp'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file 'tibia.vtp'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file 'fibula.vtp'.
+[2026-11-29 18:58:58.091] [warning] Couldn't find file '.\Geometry\OK_tibia.obj'.
+[2026-11-29 18:58:58.460] [warning] Running tool Runner18...
+[2026-11-29 18:58:58.460] [info] No external loads will be applied (external loads file not specified).
+[2026-11-29 18:58:58.858] [cout] [info] MODEL: Runner18
+
+numStates = 75
+numCoordinates = 16
+numSpeeds = 16
+numActuators = 21
+numBodies = 4
+numConstraints = 0
+numProbes = 0
+
+ANALYSES (total: 2)
+analysis[0] = ForceReporter
+analysis[1] = PointKinematics
+
+BODIES (total: 4)
+body[0] = pelvis. mass: 12.1489
+              moments of inertia:  ~[0.134454,0.113919,0.0757283]
+              products of inertia: ~[0,0,0]
+body[1] = femur_r. mass: 9.59514
+              moments of inertia:  ~[0.177627,0.0465625,0.187311]
+              products of inertia: ~[0,0,0]
+body[2] = patella_r. mass: 0.4875
+              moments of inertia:  ~[1.6e-05,7.4e-05,7.4e-05]
+              products of inertia: ~[0,0,0]
+body[3] = tibia_r. mass: 3.82458
+              moments of inertia:  ~[0.0349592,0.00353754,0.0354447]
+              products of inertia: ~[0,0,0]
+
+JOINTS (total: 4)
+joint[0] = ground_pelvis. parent: ground_offset, child: pelvis_offset
+joint[1] = hip_r. parent: pelvis_offset, child: femur_r_offset
+joint[2] = pf_r. parent: femur_r_offset, child: patella_r_offset
+joint[3] = knee_r. parent: femur_r_offset, child: tibia_r_offset
+
+ACTUATORS (total: 21)
+actuator[0] = vas_med_r
+actuator[1] = vas_int_r
+actuator[2] = vas_lat_r
+actuator[3] = aACL_muscle
+actuator[4] = pACL_muscle
+actuator[5] = aPCL_muscle
+actuator[6] = pPCL_muscle
+actuator[7] = LCL_muscle
+actuator[8] = PFL_muscle
+actuator[9] = CAPa_muscle
+actuator[10] = CAPl_muscle
+actuator[11] = CAPo_muscle
+actuator[12] = CAPm_muscle
+actuator[13] = aMCL_muscle
+actuator[14] = iMCL_muscle
+actuator[15] = pMCL_muscle
+actuator[16] = aCM_muscle
+actuator[17] = pCM_muscle
+actuator[18] = cPT_muscle
+actuator[19] = mPT_muscle
+actuator[20] = lPT_muscle
+
+STATES (total: 75)
+y[0] = /jointset/ground_pelvis/pelvis_tilt/value
+y[1] = /jointset/ground_pelvis/pelvis_tilt/speed
+y[2] = /jointset/ground_pelvis/pelvis_list/value
+y[3] = /jointset/ground_pelvis/pelvis_list/speed
+y[4] = /jointset/ground_pelvis/pelvis_rotation/value
+y[5] = /jointset/ground_pelvis/pelvis_rotation/speed
+y[6] = /jointset/ground_pelvis/pelvis_tx/value
+y[7] = /jointset/ground_pelvis/pelvis_tx/speed
+y[8] = /jointset/ground_pelvis/pelvis_ty/value
+y[9] = /jointset/ground_pelvis/pelvis_ty/speed
+y[10] = /jointset/ground_pelvis/pelvis_tz/value
+y[11] = /jointset/ground_pelvis/pelvis_tz/speed
+y[12] = /jointset/hip_r/hip_flexion_r/value
+y[13] = /jointset/hip_r/hip_flexion_r/speed
+y[14] = /jointset/hip_r/hip_adduction_r/value
+y[15] = /jointset/hip_r/hip_adduction_r/speed
+y[16] = /jointset/hip_r/hip_rotation_r/value
+y[17] = /jointset/hip_r/hip_rotation_r/speed
+y[18] = /jointset/pf_r/pf_ty_r/value
+y[19] = /jointset/pf_r/pf_ty_r/speed
+y[20] = /jointset/knee_r/knee_angle_r/value
+y[21] = /jointset/knee_r/knee_angle_r/speed
+y[22] = /jointset/knee_r/knee_add_r/value
+y[23] = /jointset/knee_r/knee_add_r/speed
+y[24] = /jointset/knee_r/knee_rot_r/value
+y[25] = /jointset/knee_r/knee_rot_r/speed
+y[26] = /jointset/knee_r/knee_tx_r/value
+y[27] = /jointset/knee_r/knee_tx_r/speed
+y[28] = /jointset/knee_r/knee_ty_r/value
+y[29] = /jointset/knee_r/knee_ty_r/speed
+y[30] = /jointset/knee_r/knee_tz_r/value
+y[31] = /jointset/knee_r/knee_tz_r/speed
+y[32] = /forceset/rot_damper/dissipated_energy
+y[33] = /forceset/vas_med_r/activation
+y[34] = /forceset/vas_med_r/fiber_length
+y[35] = /forceset/vas_int_r/activation
+y[36] = /forceset/vas_int_r/fiber_length
+y[37] = /forceset/vas_lat_r/activation
+y[38] = /forceset/vas_lat_r/fiber_length
+y[39] = /forceset/aACL_muscle/activation
+y[40] = /forceset/aACL_muscle/fiber_length
+y[41] = /forceset/pACL_muscle/activation
+y[42] = /forceset/pACL_muscle/fiber_length
+y[43] = /forceset/aPCL_muscle/activation
+y[44] = /forceset/aPCL_muscle/fiber_length
+y[45] = /forceset/pPCL_muscle/activation
+y[46] = /forceset/pPCL_muscle/fiber_length
+y[47] = /forceset/LCL_muscle/activation
+y[48] = /forceset/LCL_muscle/fiber_length
+y[49] = /forceset/PFL_muscle/activation
+y[50] = /forceset/PFL_muscle/fiber_length
+y[51] = /forceset/CAPa_muscle/activation
+y[52] = /forceset/CAPa_muscle/fiber_length
+y[53] = /forceset/CAPl_muscle/activation
+y[54] = /forceset/CAPl_muscle/fiber_length
+y[55] = /forceset/CAPo_muscle/activation
+y[56] = /forceset/CAPo_muscle/fiber_length
+y[57] = /forceset/CAPm_muscle/activation
+y[58] = /forceset/CAPm_muscle/fiber_length
+y[59] = /forceset/aMCL_muscle/activation
+y[60] = /forceset/aMCL_muscle/fiber_length
+y[61] = /forceset/iMCL_muscle/activation
+y[62] = /forceset/iMCL_muscle/fiber_length
+y[63] = /forceset/pMCL_muscle/activation
+y[64] = /forceset/pMCL_muscle/fiber_length
+y[65] = /forceset/aCM_muscle/activation
+y[66] = /forceset/aCM_muscle/fiber_length
+y[67] = /forceset/pCM_muscle/activation
+y[68] = /forceset/pCM_muscle/fiber_length
+y[69] = /forceset/cPT_muscle/activation
+y[70] = /forceset/cPT_muscle/fiber_length
+y[71] = /forceset/mPT_muscle/activation
+y[72] = /forceset/mPT_muscle/fiber_length
+y[73] = /forceset/lPT_muscle/activation
+y[74] = /forceset/lPT_muscle/fiber_length
+
+[2026-11-29 18:58:58.865] [info] -------
+[2026-11-29 18:58:58.866] [info] Manager
+[2026-11-29 18:58:58.866] [info] -------
+[2026-11-29 18:58:58.866] [info] Starting integration at initial time 0.00 s...
+[2026-11-29 19:03:10.834] [info] PointKinematics.end: Finalizing analysis PointKinematics.
+[2026-11-29 19:03:10.834] [info] Integration complete at final time 40.00 s.
+[2026-11-29 19:03:10.834] [info]  - CPU time elapsed: 247.218750 s
+[2026-11-29 19:03:10.835] [info]  - real time elapsed: 251.968400 s
+[2026-11-29 19:03:10.835] [info]  - ratio sim-to-real time: 0.159
+[2026-11-29 19:03:10.835] [info]  - integrator method: RungeKuttaMerson
+[2026-11-29 19:03:10.835] [info]  - number of realizations: 108486
+[2026-11-29 19:03:10.835] [info]  - number of steps taken / attempted: 19486 / 27121
+[2026-11-29 19:03:10.835] [info]  - number of projections: 2978
+[2026-11-29 19:03:10.835] [info]  - number of iterations: 27121
+[2026-11-29 19:03:10.835] [info] Printing results of investigation Runner18 to .

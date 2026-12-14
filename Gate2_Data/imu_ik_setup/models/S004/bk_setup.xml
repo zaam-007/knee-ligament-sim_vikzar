@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40600">
+  <AnalyzeTool name="S004_bk">
+    <model_file>C:\VIKZ\Gate2_Data\imu_ik_setup\rajagopal_imu_zeroed.osim</model_file>
+    <results_directory>C:\VIKZ\Gate2_Data\imu_ik_setup\models\S004</results_directory>
+    <initial_time>4.490000</initial_time>
+    <final_time>4.490000</final_time>
+    <coordinates_file>C:\VIKZ\Gate2_Data\imu_ik_setup\models\S004\calib_ref.mot</coordinates_file>
+    <AnalysisSet name="Analyses">
+      <objects>
+        <BodyKinematics name="BodyKinematics">
+          <on>true</on>
+          <in_degrees>true</in_degrees>
+        </BodyKinematics>
+      </objects>
+    </AnalysisSet>
+  </AnalyzeTool>
+</OpenSimDocument>

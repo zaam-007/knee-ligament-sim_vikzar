@@ -1,0 +1,5 @@
+tier,n_features,mae_N,rmse_N,mape_pct,r2,band95_N,tier_acc_pct
+1_Shin_Only_Proxy,4,173.799,229.332,24.237,0.532,449.486,76.25
+2_Shin_Plus_EMG,6,188.709,253.594,25.484,0.428,496.997,75.0
+3_Shin_Thigh_EMG,9,32.126,47.276,4.257,0.98,92.623,93.75
+4_Full_Physics_Inputs,11,65.47,106.718,7.747,0.899,209.163,97.5
